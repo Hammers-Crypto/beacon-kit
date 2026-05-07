@@ -12,7 +12,6 @@ require (
 	github.com/ferranbt/fastssz v0.1.4-0.20240629094022-eac385e6ee79
 	github.com/stretchr/testify v1.9.0
 	golang.org/x/sync v0.7.0
-
 )
 
 require (
